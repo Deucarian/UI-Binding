@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.ui-binding",
   "version": "1.2.0",
-  "displayName": "Deucarian UI Binding",
+  "displayName": "KernKit UI Binding",
   "description": "A lightweight Unity UGUI collection-to-UI presentation package for creating, updating, removing, and synchronizing UI item prefabs from data collections.",
   "unity": "2021.3",
   "author": {
